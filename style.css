@@ -1,0 +1,436 @@
+/* ===================================
+   重置盒模型
+   =================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 16px;
+    background-color: #EDF2C5;
+    font-family: 'Noto Sans', sans-serif;
+}
+
+/* ===================================
+   Header 區域
+   =================================== */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    height: 62px;
+    color: #778A50;
+}
+
+.header > .h1 {
+    margin-right: auto;
+}
+
+.h1 {
+    display: flex;
+    justify-content: flex-start;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 44px;
+    font-weight: 900;
+    color: #778A50;
+    margin: 0;
+}
+
+/* 社交圖標 (Font Awesome) */
+.header i {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #778A50;
+    color: #F7FBDA;
+    border-radius: 3px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.header i:hover {
+    background-color: #ccd396;
+    color: #778A50;
+}
+
+/* 分隔線 */
+.divider {
+    width: 1.5px;
+    height: 24px;
+    background: #778A50;
+    display: inline-block;
+    margin: 0;
+    vertical-align: middle;
+}
+
+/* 保留按鈕外觀，但不加功能 */
+.borderbtn {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #778A50;
+    background: transparent;
+    border-style: solid;
+    border-color: #778A50;
+    border-width: 2px;
+    border-radius: 3px;
+    padding: 4px 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.borderbtn:hover {
+    background-color: #778A50;
+    color: #F7FBDA;
+}
+
+/* ===================================
+   導覽列
+   =================================== */
+.nav {
+    margin-top: 8px;
+    margin-bottom: 16px;
+    background-color: #778A50;
+    border-radius: 3px;
+}
+
+.nav-list {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none; /* 移除黑色點點 */
+}
+
+.nav-list li {
+    margin-right: 5px;
+}
+
+.nav-link {
+    display: block;
+    justify-content: center;
+    color: #F7FBDA;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 900;
+    line-height: 150%;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 3px solid #778A50;
+    border-bottom: none;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: #ccd396;
+    color: #778A50;
+    border: 3px solid #ccd396;
+    border-bottom: none;
+    border-radius: 3px 3px 0 0;
+}
+
+/* ===================================
+   文章區 (主圖片)
+   =================================== */
+.article {
+    display: flex;
+    align-items: center;
+}
+
+.article img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 3px;
+}
+
+/* ===================================
+   h2 標題
+   =================================== */
+.h2 {
+    margin: 0;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 900;
+    align-items: center;
+    padding-left: 30px;
+    display: flex;
+    height: 45px;
+    width: 100%;
+    background-color: #778A50;
+    color: #EDF2C5;
+    clear: both;
+    border-radius: 3px;
+}
+
+/* ===================================
+   內容區域
+   =================================== */
+.content {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+    margin-top: 32px;
+}
+
+.content .gallery {
+    flex: 0 0 50%;
+    box-sizing: border-box;
+}
+
+.content .aside {
+    flex: 0 0 50%;
+    box-sizing: border-box;
+}
+
+/* ===================================
+   圖片展示區
+   =================================== */
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    max-width: 528px;
+    max-height: 201px;
+}
+
+.gallery .img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 3px;
+    transition: transform 0.3s ease;
+}
+
+.gallery .img:hover {
+    transform: scale(1.05);
+}
+
+.gallery .h2 {
+    grid-column: 1 / -1;
+}
+
+/* ===================================
+   側邊聯絡資訊
+   =================================== */
+.aside {
+    max-width: 528px;
+    max-height: 201px;
+}
+
+.contact {
+    background-color: #F7FBDA;
+    padding: 16px;
+    margin-top: 16px;
+    border-radius: 3px;
+}
+
+.contact p {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 12px;
+    line-height: 150%;
+    color: #7D7D7D;
+    margin: 0 0 16px 0;
+}
+
+.contact p:last-child {
+    margin-bottom: 0;
+}
+
+.dividline {
+    width: 100%;
+    height: 1px;
+    background: #7D7D7D;
+    display: block;
+    margin: 16px 0;
+    opacity: 0.5;
+}
+
+/* ===================================
+   頁尾
+   =================================== */
+footer {
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    height: 60px;
+    background-color: #778A50;
+    color: #F7FBDA;
+    border-radius: 3px;
+    margin-top: 117px;
+}
+
+.footer {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 12px;
+    align-self: center;
+    line-height: 150%;
+    color: #EDF2C5;
+    margin: 0;
+}
+
+/* ===================================
+   響應式設計 - 平板
+   =================================== */
+@media (max-width: 992px) {
+    .header {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 16px 0;
+        gap: 12px;
+    }
+
+    .header > .h1 {
+        width: 100%;
+        text-align: center;
+        margin-right: 0;
+    }
+
+    .header i,
+    .borderbtn,
+    .divider {
+        margin: 0 auto;
+    }
+
+    .nav-list {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .content {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .content .gallery,
+    .content .aside {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 100%;
+    }
+
+    .aside {
+        max-width: 100%;
+    }
+}
+
+/* ===================================
+   響應式設計 - 手機
+   =================================== */
+@media (max-width: 768px) {
+    body {
+        padding: 0 12px;
+    }
+
+    .h1 {
+        font-size: 32px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-list {
+        flex-direction: column;
+    }
+
+    .nav-list li {
+        margin-right: 0;
+        margin-bottom: 5px;
+    }
+
+    .nav-link {
+        text-align: center;
+        border: 3px solid #778A50;
+        border-radius: 3px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .contact {
+        padding: 12px;
+    }
+
+    footer {
+        margin-top: 60px;
+    }
+}
+
+/* ===================================
+   響應式設計 - 小手機
+   =================================== */
+@media (max-width: 480px) {
+    .h1 {
+        font-size: 28px;
+    }
+
+    .header i {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+    }
+
+    .borderbtn {
+        font-size: 12px;
+        padding: 4px 6px;
+    }
+
+    .nav-link {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+
+    .contact p {
+        font-size: 11px;
+    }
+
+    .footer {
+        font-size: 11px;
+    }
+}
+
+/* ===================================
+   其他優化
+   =================================== */
+
+/* 平滑過渡 */
+a, button, .nav-link, .header i, .borderbtn {
+    transition: all 0.3s ease;
+}
+
+/* 選取顏色 */
+::selection {
+    background-color: #778A50;
+    color: #F7FBDA;
+}
+
+::-moz-selection {
+    background-color: #778A50;
+    color: #F7FBDA;
+}
+
+/* 平滑滾動 */
+html {
+    scroll-behavior: smooth;
+}
